@@ -2,79 +2,178 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon petit univers</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le plus beau des Hajji ❤️</title>
 
-    <style>
-        body {
-            margin: 0;
-            min-height: 100vh;
-            background: #f8eeee;
-            font-family: Georgia, serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
 
-        .page {
-            padding: 30px;
-            max-width: 1000px;
-        }
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-        h1 {
-            color: #8b5368;
-            font-size: 35px;
-            margin: 40px 0;
-        }
+body {
+  background: #e8bfc9;
+  color: #24151b;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
 
-        .galerie {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 20px;
-        }
+header {
+  text-align: center;
+  padding: 55px 15px 20px;
+}
 
-        img, video {
-            width: 200px;
-            height: 250px;
-            object-fit: cover;
-            border-radius: 15px;
-        }
+header p {
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
 
-        .phrase {
-            width: 100%;
-        }
-    </style>
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 7vw, 65px);
+  font-weight: normal;
+  margin-top: 20px;
+}
+
+h1 span {
+  color: #a63d5c;
+}
+
+.galerie {
+  max-width: 1050px;
+  margin: 45px auto 70px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px 55px;
+  align-items: center;
+}
+
+.photo, .video {
+  background: #fff5f5;
+  padding: 13px;
+  box-shadow: 0 12px 30px #74404b30;
+  border-radius: 5px;
+}
+
+.photo img, .video video {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.legende {
+  text-align: center;
+  padding-top: 12px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #86505f;
+}
+
+.phrase {
+  grid-column: 1 / -1;
+  background: #21151b;
+  color: #f5dce2;
+  min-height: 230px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid #f5dce2;
+  box-shadow: 0 12px 30px #74404b30;
+}
+
+.phrase h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: normal;
+}
+
+.phrase p {
+  margin-top: 15px;
+  color: #dca9b7;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #633d49;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .galerie {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 18px;
+  }
+
+  .phrase {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .photo img, .video video {
+    height: 260px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-    <div class="page">
+<header>
+  <p>Un petit coin de souvenirs ♡</p>
+  <h1>Le plus beau des Hajji <span>♥</span></h1>
+</header>
 
-        <div class="galerie">
+<main class="galerie">
 
-    <video controls width="300">
-        <source src="EDTO2154.MP4" type="video/mp4">
+  <div class="photo">
+    <img src="IMG_6889.JPG" alt="Souvenir 1">
+    <p class="legende">UN INSTANT PRÉCIEUX</p>
+  </div>
+
+  <div class="video">
+    <video controls playsinline>
+      <source src="EDTO2154.MP4" type="video/mp4">
     </video>
+    <p class="legende">SOUVENIR VIDÉO</p>
+  </div>
 
-    <img src="IMG_6889.JPG" alt="Photo 1">
+  <div class="phrase">
+    <h2>Le plus beau des Hajji ❤️</h2>
+    <p>Parce que certains souvenirs sont uniques ♡</p>
+  </div>
 
-    <div class="phrase">
-        <h1>Le plus beau des Hajji ❤️</h1>
-    </div>
-
-    <img src="IMG_5129.JPG" alt="Photo 2">
-
-    <video controls width="300">
-        <source src="NGXV3300.MP4" type="video/mp4">
+  <div class="video">
+    <video controls playsinline>
+      <source src="NGXV3300.MP4" type="video/mp4">
     </video>
+    <p class="legende">UN AUTRE SOUVENIR</p>
+  </div>
 
-</div>
+  <div class="photo">
+    <img src="IMG_5129.JPG" alt="Souvenir 2">
+    <p class="legende">POUR TOUJOURS ♡</p>
+  </div>
 
-    </div>
+</main>
+
+<footer>
+  FAIT AVEC AMOUR ♡
+</footer>
 
 </body>
 </html>
